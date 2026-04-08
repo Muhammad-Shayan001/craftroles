@@ -1,0 +1,6 @@
+{
+  "name": "CraftRoles — Niche Senior & Staff Engineering Job Board",
+  "description": "A curated, information-dense job board for Senior, Staff, and Principal Engineers with mandatory salary transparency and 1-click direct apply.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
